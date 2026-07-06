@@ -1,0 +1,30 @@
+export default function Icon({ name, size = 28 }) {
+  const paths = {
+    clock: <><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></>,
+    shield: <path d="M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6l-7-3Z"/>,
+    badge: <><circle cx="12" cy="10" r="6"/><path d="m9 15-1 6 4-2 4 2-1-6M12 7v6M9 10h6"/></>,
+    tech: <><circle cx="12" cy="8" r="4"/><path d="M5 21c.5-5 3-7 7-7s6.5 2 7 7M8 5V3h8v2"/></>,
+    truck: <><path d="M3 6h11v11H3zM14 10h4l3 4v3h-7z"/><circle cx="7" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></>,
+    battery: <><rect x="4" y="7" width="15" height="11" rx="2"/><path d="M19 10h2v5h-2M11 9l-2 5h3l-1 3 4-6h-3l1-2"/></>,
+    charger: <><rect x="4" y="7" width="10" height="11" rx="2"/><path d="M7 7V4M11 7V4M14 13h3c2 0 3 1 3 3v3"/></>,
+    laptop: <><rect x="5" y="4" width="14" height="11" rx="1"/><path d="M3 19h18l-2-4H5l-2 4Z"/></>,
+    tools: <><path d="m14 7 3-3 3 3-3 3M15 9 7 17M5 15l4 4-3 2-3-3 2-3ZM9 5l10 10"/></>,
+    screen: <><rect x="6" y="3" width="12" height="18" rx="2"/><path d="m9 9 2 2-2 3 5-5 1 3"/></>,
+    drive: <><rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="4"/><path d="M8 17h8"/></>,
+    ssd: <><rect x="7" y="3" width="10" height="18" rx="1"/><path d="M10 7h4M10 11h4M10 15h4"/></>,
+    board: <><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M7 7h2M15 7h2M7 17h2M15 17h2"/></>,
+    arrow: <path d="m9 18 6-6-6-6"/>,
+    cart: <><path d="M3 4h2l2 11h10l3-7H6"/><circle cx="9" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></>,
+    bag: <><path d="M5 8h14l1 13H4L5 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2M8 12h8"/></>,
+    stand: <><rect x="5" y="3" width="14" height="10" rx="1"/><path d="m8 13-3 7h14l-3-7M9 17h6"/></>,
+    mouse: <><path d="M12 3c-4 0-6 3-6 8v2c0 5 2 8 6 8s6-3 6-8v-2c0-5-2-8-6-8Z"/><path d="M12 3v7M9 10h6"/></>,
+    hub: <><rect x="5" y="7" width="11" height="10" rx="2"/><path d="M8 10h2M8 14h2M16 12h4M20 9v6"/></>,
+    webcam: <><rect x="4" y="6" width="16" height="11" rx="3"/><circle cx="12" cy="11.5" r="3"/><path d="M9 21h6M12 17v4"/></>,
+    clean: <><path d="M8 3h5l1 4 3 2-2 12H6L4 9l3-2 1-4Z"/><path d="M7 7h7M9 12h3"/></>,
+    protector: <><rect x="6" y="3" width="12" height="18" rx="2"/><path d="m9 13 2 2 4-5"/></>,
+    cable: <><path d="M7 3v5M5 3h4M17 16v5M15 21h4M7 8c0 7 10 1 10 8"/></>,
+    store: <><path d="M4 9v11h16V9M3 9l2-5h14l2 5"/><path d="M3 9c0 2 3 3 4 0 0 2 4 2 5 0 1 2 5 2 5 0 1 3 4 2 4 0M9 20v-6h6v6"/></>,
+    search: <><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></>,
+  };
+  return <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{paths[name]}</svg>;
+}
